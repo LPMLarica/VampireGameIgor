@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Nosifer&family=Cinzel:wght@400;600;700&display=swap');
+
+:root {
+  font-family: 'Cinzel', Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Custom scrollbar for better medieval theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a0d1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6b5b73;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8b7b83;
+}
+
+/* Custom color classes for medieval theme */
+.text-gold-400 {
+  color: #fbbf24;
+}
+
+.border-gold-400 {
+  border-color: #fbbf24;
+}
+
+.bg-medieval-stone {
+  background-color: #5a5a5a;
+}
+
+.bg-medieval-purple {
+  background-color: #6b5b73;
+}
